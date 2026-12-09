@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner - Mohenjo-daro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header id="top">
+        <h1>Plan Your Trip</h1>
+        <p>Prepare for your journey to Mohenjo-daro</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="visit.html">Visitor Information</a>
+            <a href="plan.html">Trip Planner</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Trip Planning Form</h2>
+            <p>Please fill in the following information to plan your visit.</p>
+
+            <form action="" method="get">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname"
+                    placeholder="Enter your full name" required autofocus>
+
+                    <br><br>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+
+                    <br><br>
+
+                    <label for="mobile">Mobile Number:</label>
+                    <input type="tel" id="mobile" name="mobile"
+                    placeholder="03XXXXXXXXX"
+                    pattern="03[0-9]{9}"
+                    title="Enter a Pakistani mobile number starting with 03"
+                    required>
+
+                    <br><br>
+
+                    <label for="city">Departure City:</label>
+                    <input type="text" id="city" name="city"
+                    list="cities" placeholder="Enter your city" required>
+
+                    <datalist id="cities">
+                        <option value="Karachi">
+                        <option value="Hyderabad">
+                        <option value="Larkana">
+                        <option value="Sukkur">
+                        <option value="Islamabad">
+                    </datalist>
+
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Trip Details</legend>
+
+                    <label for="travellers">Number of Travellers:</label>
+                    <input type="number" id="travellers" name="travellers"
+                    min="1" max="12" value="1" required>
+
+                    <br><br>
+
+                    <label for="date">Arrival Date:</label>
+                    <input type="date" id="date" name="date"
+                    min="2026-12-09" required>
+
+                    <br><br>
+
+                    <label for="time">Arrival Time:</label>
+                    <input type="time" id="time" name="time">
+
+                    <br><br>
+
+                    <p>Trip Type:</p>
+
+                    <input type="radio" id="solo" name="triptype" value="Solo">
+                    <label for="solo">Solo</label>
+
+                    <input type="radio" id="family" name="triptype" value="Family">
+                    <label for="family">Family</label>
+
+                    <input type="radio" id="friends" name="triptype" value="Friends">
+                    <label for="friends">Friends</label>
+
+                    <br><br>
+
+                    <label for="transport">Choose Transport:</label>
+                    <select id="transport" name="transport" required>
+                        <option value="">Select Transport</option>
+
+                        <optgroup label="Public Transport">
+                            <option value="Bus">Bus</option>
+                            <option value="Train">Train</option>
+                        </optgroup>
+
+                        <optgroup label="Private Transport">
+                            <option value="Car">Car</option>
+                            <option value="Motorcycle">Motorcycle</option>
+                        </optgroup>
+                    </select>
+
+                    <br><br>
+
+                    <p>Choose Activities:</p>
+
+                    <input type="checkbox" id="photography" name="activities" value="Photography">
+                    <label for="photography">Photography</label>
+
+                    <input type="checkbox" id="hiking" name="activities" value="Hiking">
+                    <label for="hiking">Hiking</label>
+
+                    <input type="checkbox" id="food" name="activities" value="Food Tour">
+                    <label for="food">Food Tour</label>
+
+                    <input type="checkbox" id="history" name="activities" value="History Walk">
+                    <label for="history">History Walk</label>
+
+                    <br><br>
+
+                    <label for="budget">Estimated Budget (PKR):</label>
+                    <input type="range" id="budget" name="budget"
+                    min="5000" max="100000" step="5000" value="5000">
+
+                    <br><br>
+
+                    <label for="requests">Special Requests:</label>
+                    <br>
+                    <textarea id="requests" name="requests"
+                    rows="3" maxlength="250"
+                    placeholder="Write your special requests here"></textarea>
+
+                    <br><br>
+
+                    <input type="checkbox" id="agreement" name="agreement"
+                    value="Agreed" required>
+                    <label for="agreement">I agree to the trip planning information.</label>
+
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Send Plan</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+        </section>
+
+        <p><a href="#top">Back to Top</a></p>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Explore Mohenjo-daro. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
